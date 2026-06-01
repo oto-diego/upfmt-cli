@@ -1,0 +1,17 @@
+[package]
+name = "upfmt-cli"
+version = "0.1.0"
+edition = "2021"
+authors = ["Caleb H."]
+description = "Format uptime seconds into days, hours, and minutes."
+license = "MIT"
+
+[lib]
+name = "upfmt"
+path = "src/lib.rs"
+
+[[bin]]
+name = "upfmt"
+path = "src/main.rs"
+
+[dependencies]
